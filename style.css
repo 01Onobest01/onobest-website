@@ -52,7 +52,7 @@ footer .wrap {
   background:
     linear-gradient(90deg, rgba(2,20,40,.70) 0%, rgba(2,20,40,.35) 55%, rgba(2,20,40,0) 100%),
     linear-gradient(180deg, rgba(2,20,40,.25) 0%, rgba(2,20,40,0) 45%, rgba(2,20,40,.55) 100%),
-    url("/img/hero-storm.jpg") center 40% / cover no-repeat;
+    url("/img/hero-storm.jpg") 0% 50% / cover no-repeat;
 }
 .hero-inner { padding-top: 28px; padding-bottom: 64px; width: 100%; }
 .brand-light {

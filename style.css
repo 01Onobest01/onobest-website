@@ -143,3 +143,14 @@ h2.big.light { color: #fff; }
 }
 @media (prefers-reduced-motion: reduce) { .pulse { animation: none; } .gallery img { transition: none; } }
 .gallery img.pos-low { object-position: center 75%; }
+
+/* MAYDAY guide */
+.script { background: #0b2540; color: #fff; border-left: 6px solid #d62828; border-radius: 10px; padding: 18px 22px; margin: 16px 0; font-family: ui-monospace, Consolas, monospace; letter-spacing: .02em; }
+.script p { margin: 4px 0; }
+.script em { color: #9fd3ff; font-style: normal; }
+.cta-box { background: #eef6fb; border-radius: 12px; padding: 18px 22px; margin: 28px 0; }
+.cta-box h2 { margin-top: 0; }
+.prose ol li, .prose ul li { margin-bottom: 6px; }
+.cta-link { display: inline-block; margin-left: 18px; color: #fff; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width: 560px) { .cta-link { display: block; margin: 14px 0 0; } }
+main.prose { padding-top: 28px; padding-bottom: 28px; }
